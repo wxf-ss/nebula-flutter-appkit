@@ -1,0 +1,7 @@
+{
+  "APP_ENV": "dev",
+  "APP_NAME": "Nebula AppKit Dev",
+  "API_BASE_URL": "https://dev-api.example.com",
+  "ENABLE_DEV_TOOLS": "true",
+  "API_VERSION": "v1"
+}

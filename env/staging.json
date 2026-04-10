@@ -1,0 +1,7 @@
+{
+  "APP_ENV": "staging",
+  "APP_NAME": "Nebula AppKit Staging",
+  "API_BASE_URL": "https://staging-api.example.com",
+  "ENABLE_DEV_TOOLS": "true",
+  "API_VERSION": "v1"
+}

@@ -1,0 +1,12 @@
+app:
+  name: nebula_flutter_appkit
+  semver: 1.0.0
+  build_number: 1
+  channel: stable
+
+api:
+  version: v1
+
+compatibility:
+  min_flutter: 3.24.5
+  min_dart: 3.4.0
