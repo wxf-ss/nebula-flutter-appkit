@@ -5,6 +5,9 @@ build/
 .pub/
 .pub-cache/
 coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/generated_plugin_registrant.dart
 
 # IDE
 .idea/
@@ -21,6 +24,9 @@ ios/Pods/
 ios/.symlinks/
 ios/Flutter/Flutter.framework
 ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+android/local.properties
 
 # Env outputs
 env/*.local.json
